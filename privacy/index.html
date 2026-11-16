@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridian privacy policy</title>
+<meta name="description" content="Meridian privacy policy">
+<meta name="color-scheme" content="light dark">
+<style>:root{color-scheme:light dark;--bg:#fff;--fg:#1c1c1e;--muted:#5b5b60;--line:#d9d9de;--link:#0a58ca;--code:#f2f2f5}
+@media (prefers-color-scheme:dark){:root{--bg:#121214;--fg:#f2f2f5;--muted:#a9a9b0;--line:#34343a;--link:#7fb2ff;--code:#202024}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:1.25rem 1rem 3rem}
+h1{font-size:1.75rem;line-height:1.25;margin:.5rem 0 1rem}h2{font-size:1.2rem;margin:2rem 0 .5rem}
+a{color:var(--link)}a:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+code{background:var(--code);padding:.1em .35em;border-radius:4px;font-size:.9em;overflow-wrap:anywhere}
+ul{padding-left:1.25rem}li{margin:.35rem 0}
+.table{overflow-x:auto;margin:1rem 0}table{border-collapse:collapse;width:100%;min-width:30rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}th{background:var(--code)}
+nav{font-size:.95rem;color:var(--muted)}</style>
+</head>
+<body>
+<main>
+<nav aria-label="Language"><a href="../">Meridian</a> · <a href="../privacidad/" hreflang="es" lang="es">Español</a></nav>
+<h1>Meridian privacy policy</h1>
+<p><strong>Last updated:</strong> November 15, 2026</p>
+<p>Meridian is a planner that keeps your schedule on your iPhone. You don't create an account: we never ask for your email, phone number or a password.</p>
+<p>This policy has not been reviewed by a lawyer yet. We wrote it from what the app actually does.</p>
+<h2>Who is responsible</h2>
+<p>Fausto Pinto Cabrera, an individual ("persona física") in Mexico ("we", "us"). Contact: <a href="mailto:privacidad@axiopasses.com">privacidad@axiopasses.com</a>.</p>
+<h2>What stays on your iPhone</h2>
+<p>Everything you enter stays on your iPhone and we can't see it. That includes your schedule, activities, pursuits and plans, notes and ratings, settings, and the "About you" details (name, birth date, gender, country, a short description, and facts you add such as your job, an injury or your budget). It's stored in the app's private storage. iOS may include it in your own iCloud or computer backups of the iPhone, which Apple or you control, not us.</p>
+<p><strong>Export my data.</strong> In <strong>Profile → Privacy</strong>, <em>Export my data</em> creates a JSON file on your iPhone and opens the share sheet so you can save or send it yourself. It contains your schedule, your pursuits, your events and the "About you" details and facts. It doesn't contain your plans or your settings, and it isn't sent to us.</p>
+<h2>Text you copy to an AI assistant</h2>
+<p>Some steps (creating a plan, adding a pursuit, adjusting a plan) build a prompt for you to copy into an AI assistant you choose, such as ChatGPT, Claude, Gemini or DeepSeek. The prompt can include your "About you" details and facts, your fixed activities and your notes. <strong>Meridian doesn't send it anywhere.</strong> It goes to the clipboard, and you decide where to paste it. That service's own privacy policy then applies. With Apple's Universal Clipboard, the copied text can also appear on your other Apple devices for a short time.</p>
+<h2>What our server receives, and why</h2>
+<p>After you finish setup, Meridian sends the following to our server whenever reminders are on (they are on by default). It does this so the reminder card on your Lock Screen and Dynamic Island (a "Live Activity") can appear before an activity starts and end when it ends, even while Meridian is closed.</p>
+<div class="table"><table><thead><tr><th scope="col">Data</th><th scope="col">Example</th><th scope="col">Why</th></tr></thead><tbody><tr><td>A random install ID, plus a scrambled (hashed) copy of a secret key that stays on your iPhone</td><td><code>3f2a9c…</code></td><td>To recognise your install without an account</td></tr><tr><td>Apple push tokens for Live Activities</td><td>a long code made by Apple</td><td>So Apple can start, update and end the reminder card on your iPhone</td></tr><tr><td>Your next 4 days of activities, at most 50: name (first 80 characters), category, start and end time</td><td>"Swim · pursuit · 07:00–08:00"</td><td>To know when to show each card and what it says</td></tr><tr><td>Your time zone, whether you use 12- or 24-hour time, and how many minutes early the card should appear</td><td><code>America/Mexico_City</code>, 24h, 10 min</td><td>To show the card at the right time and format</td></tr></tbody></table></div>
+<p>We don't link this data to your name or identity, use it for advertising or tracking, or sell or share it for anyone's marketing.</p>
+<p><strong>Activity names can be personal.</strong> You choose them, so a name like "Therapy" or "Doctor" is sent as written. If you don't want a name to leave your iPhone, give it a neutral name, or turn reminders off.</p>
+<p><strong>Your IP address.</strong> Like any internet service, our server sees your IP address when the app connects. We use it only to block abuse (limits on how many requests one address can make) and in technical logs.</p>
+<h2>Crash reports</h2>
+<p>When a release build of Meridian crashes or freezes, it sends a crash report to Sentry, a service that collects crash reports for us, so we can fix the problem. A report contains which part of the code failed, your iPhone model, the iOS and app version, and a random ID Sentry creates for the install. It contains no screenshots, no activity names or anything else you entered, and no web addresses the app called. Crash reports aren't linked to your identity or used for tracking. Sentry also sees your IP address when a report arrives.</p>
+<h2>How long we keep it</h2>
+<ul><li><strong>Activities and their Live Activity tokens:</strong> deleted automatically about a day after each activity ends. The database clears expired items in the background, which can take a few more days. Activities you delete or change, or that fall out of the next 4 days, are removed at the next sync.</li><li><strong>Install ID, hashed key, push-to-start token, time zone and format:</strong> deleted 90 days after the app last contacted our server, or right away when you use <strong>Profile → Delete all data</strong>.</li><li><strong>Technical logs</strong> (IP address, time, the address the app called, and the result): 30 days.</li><li><strong>Abuse protection</strong> (AWS WAF): AWS keeps a small sample of requests, including the IP address, for about 3 hours.</li><li><strong>Database backups:</strong> our database keeps a rolling backup of the last 35 days for disaster recovery. Deleted data can stay in that backup for up to 35 days. It isn't used for anything else.</li><li><strong>Crash reports:</strong> kept by Sentry under its retention settings.</li></ul>
+<h2>Who helps us (service providers)</h2>
+<ul><li><strong>Amazon Web Services</strong> (servers, database, logs; United States, Virginia region <code>us-east-1</code>) stores and processes the data above on our behalf.</li><li><strong>Apple</strong> delivers the reminder cards to your iPhone through its push service. The card's activity name and times pass through Apple to reach you.</li><li><strong>Sentry</strong> (Functional Software, Inc.; United States) stores crash reports on our behalf.</li></ul>
+<p>So your data is stored and processed in the United States.</p>
+<p>We don't sell your data or share it with anyone else, unless the law requires it.</p>
+<h2>Your choices and rights</h2>
+<ul><li><strong>Stop sending data:</strong> turn off reminders in Profile. At the next sync the server's activity list becomes empty. The install record then expires after 90 days, or you can delete it right away (next point).</li><li><strong>Delete everything:</strong> <strong>Profile → Delete all data</strong> first deletes your install's data on our server. Then it erases everything on your iPhone and starts the app over. If the server can't be reached, the app asks whether to try again or delete only on the iPhone. In that case the server data expires after 90 days.</li><li><strong>Delete the app:</strong> removes everything on your iPhone. Server data then expires as described above.</li><li><strong>Get a copy of your data:</strong> use <strong>Profile → Privacy → Export my data</strong> (see above).</li><li><strong>Access, correction, deletion, objection (in Mexico, your ARCO rights), and the rights you may have where you live:</strong> write to <a href="mailto:privacidad@axiopasses.com">privacidad@axiopasses.com</a>. There are no accounts, so we can't look up your server data by name or email; the in-app Delete all data is the reliable way to erase it. We reply within 20 business days.</li><li>You can also complain to the data protection authority where you live.</li></ul>
+<h2>Children</h2>
+<p>Meridian isn't directed at children, and we don't knowingly collect their data.</p>
+<h2>Changes</h2>
+<p>If we change this policy, we'll update the date above. For important changes we'll also tell you in the app before they apply.</p>
+</main>
+</body>
+</html>
